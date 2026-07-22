@@ -106,6 +106,8 @@ npm start
 ## Contributors
 
 - Fathima B S
+- Alfin Sunny
+- John Abraham
 
 ---
 
